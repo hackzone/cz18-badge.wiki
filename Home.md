@@ -1,4 +1,6 @@
 ## Assembly Instructions
+Important: the third tooth in the top row has a cut, and a bridge soldered onto it. This is intentional, and needed to have a functional badge. Be sure to not accidentally solder the cut shut again, and to not accidentally remove the bridge either!
+
 You can find detailed assembly instructions with pictures [here](https://imgur.com/a/RtPXYXn).
 
 ## K so what do?

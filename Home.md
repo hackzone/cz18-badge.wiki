@@ -13,7 +13,6 @@ The badge has different modes (433MHz radiofrequent, infrared, sound, and torchl
 * The torchlight modifies its intensity based on which slot is currently selection.
 
 ## Current bugs
-* Sound playback is borked -> the frequency is not modulated properly for some reason.
 * The TV-B-Gone functionality to turn off all brands of televisions is not yet implemented. (You can of course learn the power off command of a remote you have nearby already.)
 
 ***
